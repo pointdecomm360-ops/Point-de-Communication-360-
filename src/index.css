@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-p360-red: #E10600;
+  --color-p360-black: #0B0B0B;
+
+  --color-dark-primary: #FFB4A8;
+  --color-dark-on-primary: #680200;
+  --color-dark-primary-container: #E10600;
+  --color-dark-on-primary-container: #FFF2F0;
+  --color-dark-secondary: #FFB4A8;
+  --color-dark-secondary-container: #8E1208;
+  --color-dark-on-secondary-container: #FF9A8A;
+  --color-dark-surface: #131313;
+  --color-dark-surface-bright: #3A3939;
+  --color-dark-surface-container-lowest: #0E0E0E;
+  --color-dark-surface-container-low: #1C1B1B;
+  --color-dark-surface-container: #201F1F;
+  --color-dark-surface-container-high: #2A2A2A;
+  --color-dark-surface-container-highest: #353534;
+  --color-dark-on-surface: #E5E2E1;
+  --color-dark-surface-variant: #5E3F3A;
+  --color-dark-on-surface-variant: #E9BCB5;
+  --color-dark-outline: #AF8781;
+  --color-dark-outline-variant: #5E3F3A;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+@layer base {
+  html {
+    background-color: #0B0B0B;
+    color: #E5E2E1;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@layer utilities {
+  .hero-fluted-glow {
+    background:
+      radial-gradient(
+        ellipse 88% 82% at 64% 44%,
+        rgba(255, 146, 52, 0.96) 0%,
+        rgba(244, 52, 16, 0.88) 34%,
+        rgba(225, 6, 0, 0.65) 58%,
+        rgba(105, 8, 0, 0.24) 80%,
+        transparent 100%
+      ),
+      radial-gradient(
+        circle at 18% 82%,
+        rgba(225, 6, 0, 0.24) 0%,
+        transparent 60%
+      );
+  }
+
+  .hero-fluted-ribs {
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgba(8, 8, 8, 0.68) 0px,
+      rgba(8, 8, 8, 0.68) 6px,
+      rgba(255, 214, 158, 0.2) 7px,
+      rgba(255, 146, 64, 0.06) 14px,
+      rgba(8, 8, 8, 0.56) 18px,
+      rgba(8, 8, 8, 0.68) 22px
+    );
+    mask-image: linear-gradient(
+      115deg,
+      transparent 6%,
+      rgba(0, 0, 0, 0.78) 28%,
+      rgba(0, 0, 0, 1) 58%,
+      rgba(0, 0, 0, 0.9) 88%,
+      transparent 100%
+    );
+    -webkit-mask-image: linear-gradient(
+      115deg,
+      transparent 6%,
+      rgba(0, 0, 0, 0.78) 28%,
+      rgba(0, 0, 0, 1) 58%,
+      rgba(0, 0, 0, 0.9) 88%,
+      transparent 100%
+    );
+  }
+}

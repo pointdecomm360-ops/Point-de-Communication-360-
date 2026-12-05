@@ -1,0 +1,8 @@
+{
+  "name": "Point de Communication 360",
+  "description": "Agence de communication ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

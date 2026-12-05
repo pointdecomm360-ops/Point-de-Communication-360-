@@ -1,0 +1,476 @@
+<!DOCTYPE html><html lang="fr" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P360° PWA Mobile — Agence de Communication 360°</title>
+  <meta name="theme-color" content="#E10600">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c7c9e56479f5b67e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'p360-red': '#E10600',
+        'p360-black': '#0B0B0B',
+        'light-primary': '#B30400',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E10600',
+        'light-on-primary-container': '#FFF2F0',
+        'light-secondary': '#B02D1E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD644E',
+        'light-on-secondary-container': '#650100',
+        'light-tertiary': '#004DCB',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0163FF',
+        'light-on-tertiary-container': '#F4F4FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8F8',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FCF8F8',
+        'light-surface-dim': '#DCD9D9',
+        'light-surface-bright': '#FCF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F2',
+        'light-surface-container': '#F0EDEC',
+        'light-surface-container-high': '#EBE7E7',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#FFDAD4',
+        'light-on-surface-variant': '#5E3F3A',
+        'light-outline': '#936E68',
+        'light-outline-variant': '#E9BCB5',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F3F0EF',
+        'light-inverse-primary': '#FFB4A8',
+        'dark-primary': '#FFB4A8',
+        'dark-on-primary': '#680200',
+        'dark-primary-container': '#E10600',
+        'dark-on-primary-container': '#FFF2F0',
+        'dark-secondary': '#FFB4A8',
+        'dark-on-secondary': '#680200',
+        'dark-secondary-container': '#8E1208',
+        'dark-on-secondary-container': '#FF9A8A',
+        'dark-tertiary': '#B4C5FF',
+        'dark-on-tertiary': '#002A77',
+        'dark-tertiary-container': '#0163FF',
+        'dark-on-tertiary-container': '#F4F4FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#131313',
+        'dark-surface-dim': '#131313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-surface-container-highest': '#353534',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#5E3F3A',
+        'dark-on-surface-variant': '#E9BCB5',
+        'dark-outline': '#AF8781',
+        'dark-outline-variant': '#5E3F3A',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#C00500',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-p360-black text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-p360-black border-x border-dark-outline-variant">
+
+    <!-- En-tête PWA Mobile -->
+    <header class="sticky top-0 z-40 bg-dark-surface-container-low border-b border-dark-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAh_4AWYZTbApZvZzFW-UjiPokH5nzw78zX-KdkL-SxS1aFR2Fcht_ne4LIO3MEZh5UqV-Wjsgf5jaYTlGUh-WD3VnMtmKENj0nbkDZ3d_JtjZxFdvjqW2tQlc7AUrEBNC5dMIPQSDB9Z2M_UmuboljiDAzHKPaz5ifVUEVQSK9fqaJtCqqFMv7Wqqp85nkfguH_fuHxnYDbblhVyKlY4OrDjEpKUMGtNalahKuQy_Enrf8qF9kgEZvhqg" alt="Logo P360°" class="w-10 h-10 rounded-md object-cover bg-dark-surface-container" data-stitch-original-src="04bd0973cf3dfebf===../../uploads/ic-ne-5be395.png">
+        <div>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface block">P360° PWA</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary block">Réseau POINT D&#39;ACCÈS</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs">
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-sm">
+          <span data-design-text-token="label-sm">Installer</span>
+        </span>
+      </div>
+    </header>
+
+    <main class="flex-1 space-y-6 pb-8">
+
+      <!-- Hero Mobile Mégaphone -->
+      <section class="relative overflow-hidden bg-dark-surface-container-lowest border-b border-dark-outline-variant px-gutter-md py-gutter-xl">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCo548GKS0VRo8oWKZ1iSxBeBOD9O6nc-PxgaF40eDhyeojnxAXQm4REn8DSSUwk8-XWS8zLCxtSY8BSQXg7YJT6ffZYMQCkMH_-uDLyjyo29KgGBH2_tE78K_GHZwicEPP9-4CUmwiWnGrR1jAKLklU-wudu1xYM5LZ9_rqGRhudLfm5QXG-1pYdkiLVTXdoQWVqq2e3NITkOqi_DmLyq1DxJ1H6xk4hL3uq_1Yu2ryL2CpRd2doG0Pg" alt="Studio P360°" class="w-full h-full object-cover opacity-40" data-stitch-original-src="eb13ace37b8ef522===../../images/hero_p360_studio.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-p360-black via-dark-surface/85 to-dark-surface/50"></div>
+        </div>
+        <div class="relative z-10 flex flex-col items-start gap-gutter-md">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Communication 360°</span>
+          <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface text-balance">
+            Le Mégaphone de Votre Entreprise.
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Revue de presse, imprimerie, publicité et marketing digital avec vos Tickets de Services.
+          </p>
+          <a href="#packages-mobile" class="w-full text-center py-3 px-6 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-lg">
+            Souscrire maintenant
+          </a>
+        </div>
+      </section>
+
+      <!-- 3 Étapes Tickets Mobile -->
+      <section class="px-gutter-md space-y-3">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface">Tickets de Services</h2>
+        <div class="space-y-3">
+          <div class="bg-dark-surface-container rounded-lg p-gutter-md border border-dark-outline-variant flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded-full bg-p360-red text-dark-on-primary-container flex items-center justify-center font-headline text-title-md shrink-0">1</span>
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Je souscris</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Choix du package et du budget.</p>
+            </div>
+          </div>
+          <div class="bg-dark-surface-container rounded-lg p-gutter-md border border-dark-outline-variant flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded-full bg-p360-red text-dark-on-primary-container flex items-center justify-center font-headline text-title-md shrink-0">2</span>
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Je reçois mes tickets</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Crédits selon montant &amp; pourcentage.</p>
+            </div>
+          </div>
+          <div class="bg-dark-surface-container rounded-lg p-gutter-md border border-dark-outline-variant flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded-full bg-p360-red text-dark-on-primary-container flex items-center justify-center font-headline text-title-md shrink-0">3</span>
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">J&#39;utilise mes tickets</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Affiches, vidéos, impression &amp; presse.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Packages Mobile (enrichis en images) -->
+      <section id="packages-mobile" class="px-gutter-md space-y-3">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface">Nos Packages</h2>
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhCwV_lCPdIl_vEtORlcoypxlHP36pXSWFAT2veuT9H1SJtngVjSHC3AjDIFoESDow_lisQ8dYyFrLmiGm92WJeDCX-TTXRyMmg71cXCDPKRH7cMKIU9d1jm7MASx_bnJ6P7fqZI5eHXET85K-bnHbjntQIuPYvay0Y1Zys5xBoGmhNj2blBqmQ3K7XfQp54Y8qxj3V7LjV1dQ0tsvRJbw-ZeQNdD4wrKlefXoFIT21VCwoOc9MUJOFSZ9AA" alt="Package Artistes P360°" class="w-full h-36 object-cover" data-stitch-original-src="274a25e716143b1b===../../images/pkg_artistes_stage.jpg">
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Package Artistes</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Affiches, teasers &amp; diffusion</p>
+              </div>
+              <button type="button" onclick="choosePkg(&#39;Package Artistes&#39;)" class="px-4 py-2 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-sm shrink-0">Souscrire</button>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0h5l3IiLYU_vo2tYg0WCkHML6jjBtCynmIqrvhMpWu9qU7xf2sHL0vDEjc9YmRgroXXZ1J49oj5ZixQWJdQJS7kT46q5BK25Tjn_6v0QrgdNyvdGobDR2nCuWRIR9bdqASD92PMU5wnfBzsNhKhwA2BH8HQsHFW9ZAStucUg2ML6rwzOTxcKJgQXImrsuOTjaBhs0SSRPTG-TmQZkmN-1dhigyygot-E6L-rthVeyht-8zGglMjYYH77M" alt="Package Églises et Ministères P360°" class="w-full h-36 object-cover" data-stitch-original-src="29cd34ec93ba9746===../../images/pkg_eglises_choir.jpg">
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Églises &amp; Ministères</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Visuels, couverture &amp; bulletins</p>
+              </div>
+              <button type="button" onclick="choosePkg(&#39;Package Églises &amp; Ministères&#39;)" class="px-4 py-2 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-sm shrink-0">Souscrire</button>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWdoCEriV-p1Wbe2EeICCRIXPxVsFY9wpwv-QWVfVlbWYKiRt_l1kvyGfOgBSQS0NTIGvl0G7Qlo2s62hhflgGp6AA79XXIXOOYpFnd0rPWQSKUQqhsAm5lt9_YkTez2Q0ibC0TP9XYBzCcNrILs_tyhdhOkBSEvoX7NV-li0rwQJUsztuIMzDKeYLQ_q1y-2usumU8sipkNe5QxK7RtZSmMbaKaxBDVaa4KNLo70ZS-j-eT0RWko" alt="Package PME P360°" class="w-full h-36 object-cover" data-stitch-original-src="29a3f5f6d7b57c5f===../../images/pkg_pme_office.jpg">
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Package PME</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Identité, print &amp; pub digitale</p>
+              </div>
+              <button type="button" onclick="choosePkg(&#39;Package PME&#39;)" class="px-4 py-2 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-sm shrink-0">Souscrire</button>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0AQMs3vRW2byEpLcqpB9GpuJBpiadOx7ZQ8EMHqpKjDLv2pQ_Vdb-AMAYHNO8Tu-udoNgQnSsiByCM3aqKp9zecX3JLRk4aETOZlYGF6mT3QkqgJ6EK6NOglkR3NHk6jZd092a5uztEj4bx3C27O5MOLiOgunfX5poMb7PiwvsHc5lmZOsQ5QPd7S0Askw3FJnT4PlFqhyf9R1PDrUOw2F2EyKddtXm3Jy-c5-e3Q2qB4zYTQ" alt="Package Sur mesure P360°" class="w-full h-36 object-cover" data-stitch-original-src="c2dc8c8c0b5806fe===../../images/cat_campaign.jpg">
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Package Sur mesure</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Stratégie 360° dédiée</p>
+              </div>
+              <button type="button" onclick="choosePkg(&#39;Package Sur mesure&#39;)" class="px-4 py-2 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-sm shrink-0">Souscrire</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Galerie & Catalogue en Images -->
+      <section id="catalogue-mobile" class="px-gutter-md space-y-3">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface">Catalogue en Images</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0AQMs3vRW2byEpLcqpB9GpuJBpiadOx7ZQ8EMHqpKjDLv2pQ_Vdb-AMAYHNO8Tu-udoNgQnSsiByCM3aqKp9zecX3JLRk4aETOZlYGF6mT3QkqgJ6EK6NOglkR3NHk6jZd092a5uztEj4bx3C27O5MOLiOgunfX5poMb7PiwvsHc5lmZOsQ5QPd7S0Askw3FJnT4PlFqhyf9R1PDrUOw2F2EyKddtXm3Jy-c5-e3Q2qB4zYTQ" alt="Campagnes &amp; Affiches P360°" class="w-full h-28 object-cover" data-stitch-original-src="c2dc8c8c0b5806fe===../../images/cat_campaign.jpg">
+            <div class="p-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary block">Design</span>
+              <h3 class="font-title text-label-lg text-dark-on-surface">Affiches &amp; Logos</h3>
+            </div>
+          </article>
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvpI41MHJXiL_5M6OWwtDHDXoTAaX8wXkl4uZ7sv7TWqFJTNXgfUbnL7s0vBaX8Q1jfKO9hSlQohA1T49mP0avAOhvkn2s6FOdfYPrrXYqymJ1te0quWgRgsdqSAfZS12iEgH7RnwGc3Ltz1ro5f8D7eip3eY343ALhxne3xHjMLFKYcoO4SdAsTAUMsQFqZUAQLaAurur0koBC1nW1lSSOJSariYrlcIeucwth1a0wRk4" alt="Imprimerie Grand Format P360°" class="w-full h-28 object-cover" data-stitch-original-src="b9b7e57dfb939354===../../images/cat_print.jpg">
+            <div class="p-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary block">Imprimerie</span>
+              <h3 class="font-title text-label-lg text-dark-on-surface">Grand Format</h3>
+            </div>
+          </article>
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZv3voCy2fKlR58LUxLLEMzTEOjR3n1LVEYKgyKGM28O4vGIrOSTHVaIr57TKJHO74cJPpJol9z7L_9HIwZaKPxT0ryxoMyjmxEf3N9Iwee5KaCtOXGILtOMOB6bocPcZIlHRrkqNdQlZjZ82fKS2H9h8U98QLIsFekYNk0xOPT9UZgx2ZhtaERit4rVmDCyxvN8G2w6pr35oX2-Zxb8VwMBa7cMj-mxmm3ZUhIMuLqyO0" alt="Production Vidéo Studio P360°" class="w-full h-28 object-cover" data-stitch-original-src="40b0e406846dfd26===../../images/cat_video.jpg">
+            <div class="p-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary block">Studio</span>
+              <h3 class="font-title text-label-lg text-dark-on-surface">Spots &amp; Vidéos</h3>
+            </div>
+          </article>
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCo548GKS0VRo8oWKZ1iSxBeBOD9O6nc-PxgaF40eDhyeojnxAXQm4REn8DSSUwk8-XWS8zLCxtSY8BSQXg7YJT6ffZYMQCkMH_-uDLyjyo29KgGBH2_tE78K_GHZwicEPP9-4CUmwiWnGrR1jAKLklU-wudu1xYM5LZ9_rqGRhudLfm5QXG-1pYdkiLVTXdoQWVqq2e3NITkOqi_DmLyq1DxJ1H6xk4hL3uq_1Yu2ryL2CpRd2doG0Pg" alt="Revue de Presse et Diffusion" class="w-full h-28 object-cover" data-stitch-original-src="eb13ace37b8ef522===../../images/hero_p360_studio.jpg">
+            <div class="p-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary block">Presse</span>
+              <h3 class="font-title text-label-lg text-dark-on-surface">Journal P360°</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Formulaire de Souscription Professionnelle -->
+      <section id="souscription-mobile" class="px-gutter-md space-y-3">
+        <div>
+          <span class="font-label text-label-sm text-dark-primary uppercase">Dossier Officiel</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface">Souscription Pro</h2>
+        </div>
+
+        <form id="mob-sub-form" onsubmit="handleMobSub(event)" class="bg-dark-surface-container border border-dark-outline-variant rounded-xl p-gutter-md space-y-3">
+          <div>
+            <label for="m-type" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Type de souscripteur *</label>
+            <select id="m-type" required class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+              <option value="Artiste">Artiste</option>
+              <option value="Église / Ministère">Église / Ministère</option>
+              <option value="PME">PME / Entreprise</option>
+              <option value="Autre">Autre organisation</option>
+            </select>
+          </div>
+          <div>
+            <label for="m-pkg" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Package souhaité *</label>
+            <select id="m-pkg" required class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+              <option value="Package Artistes">Package Artistes</option>
+              <option value="Package Églises &amp; Ministères">Package Églises &amp; Ministères</option>
+              <option value="Package PME">Package PME</option>
+              <option value="Package Sur mesure">Package Sur mesure</option>
+            </select>
+          </div>
+          <div>
+            <label for="m-entity" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Nom de l&#39;entité *</label>
+            <input id="m-entity" type="text" required placeholder="Ex: Studio Horizon" class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+          </div>
+          <div>
+            <label for="m-manager" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Responsable *</label>
+            <input id="m-manager" type="text" required placeholder="Nom complet" class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="m-phone" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Téléphone *</label>
+              <input id="m-phone" type="tel" required placeholder="+243..." class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+            </div>
+            <div>
+              <label for="m-city" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Ville *</label>
+              <input id="m-city" type="text" required placeholder="Kinshasa" class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+            </div>
+          </div>
+          <div>
+            <label for="m-email" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">E-mail *</label>
+            <input id="m-email" type="email" required placeholder="contact@entreprise.com" class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+          </div>
+          <div>
+            <label for="m-sector" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Secteur d&#39;activité *</label>
+            <input id="m-sector" type="text" required placeholder="Musique, Commerce, Église..." class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+          </div>
+          <div>
+            <label for="m-obj" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Objectifs *</label>
+            <input id="m-obj" type="text" required placeholder="Notoriété, lancement, campagne..." class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+          </div>
+          <div>
+            <label for="m-budget" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Budget envisagé *</label>
+            <input id="m-budget" type="text" required placeholder="Détermine vos tickets de services" class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface">
+          </div>
+          <div>
+            <label for="m-msg" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Message libre</label>
+            <textarea id="m-msg" rows="2" placeholder="Précisez vos besoins..." class="w-full bg-p360-black border border-dark-outline-variant rounded-md px-3 py-2.5 text-body-md text-dark-on-surface"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 px-5 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-lg">
+            Envoyer &amp; Générer PDF WhatsApp
+          </button>
+        </form>
+
+        <div id="mob-sub-confirm" class="hidden bg-dark-surface-container border border-p360-red rounded-xl p-gutter-md text-center space-y-3">
+          <span class="material-symbols-outlined text-headline-lg text-dark-primary" aria-hidden="true">check_circle</span>
+          <h3 class="font-title text-title-md text-dark-on-surface">Souscription Prête !</h3>
+          <p class="font-body text-body-md text-dark-on-surface-variant">Votre PDF P360° a été généré. Envoyez-le sur notre WhatsApp.</p>
+          <a id="mob-wa-link" href="https://wa.me/243835109601" target="_blank" rel="noopener noreferrer" class="block w-full py-2.5 px-4 rounded-full bg-p360-red text-dark-on-primary-container font-label text-label-lg">Ouvrir WhatsApp P360°</a>
+        </div>
+      </section>
+
+      <!-- Équipe Mobile (préservant les membres exacts) -->
+      <section id="equipe-mobile" class="px-gutter-md space-y-3">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface">Notre Équipe</h2>
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant flex items-center gap-gutter-md p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAb1rXOzJ_7n0iK1Vv5vB8srl6c6daQAjEZOV5x4HeWlwk50gcGYrNYDv-Lufe74FNDzjY6VWw_SKJZMULxtg-yoZ9Bz5mIt4mo3zufd0LUCN9oukBGo4t2q94Qg6RNLTA07nBHq1I6CLvsYkiU5CQnfcXOf0jAOarpCwYHuLJJDQnKaibTUQVensJjMQ0c5VZAGIEYmcSWXtbBiBDcDkO0oDadqAL0MP720G_p1R83eSGDNKRfl4fPs1M" alt="Coach Dieuleveveut TANGA" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="30dffe4c514e42a7===../../uploads/499933442_122216553338083251_82905972583-13e105.jpg">
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Coach Dieuleveveut TANGA</h3>
+              <p class="font-label text-label-sm text-dark-primary">Directeur Général &amp; Stratégie 360°</p>
+            </div>
+          </article>
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant flex items-center gap-gutter-md p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQz1dmXxqG7AmT32ov7d0w4Oqsm0elM7FLz4RthM86JbOwjPIFAFXC-fP4XSdFSImEznWT4ACyPDce2KXkXXfTmr8ok97H4HCoGPnQB7HPQ9uyMlmrUzxr-sPnEGIwovwJ_VQcaRop6tKtK30eZfNjyWoOwObxbqGwAhpGzd36rIyOlX1QVpZ2C6_UwYdIA4HWR3mtXCOrCZ1Cqma7M20Y32CWiF8S-YVUE0qIMzCze-Bib-ECFPoNzfE" alt="Plachel SHAKO" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="9c51b24d75cb90a4===../../uploads/496856183_1197404932119016_6271225463182-6660f7.jpg">
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Plachel SHAKO</h3>
+              <p class="font-label text-label-sm text-dark-primary">Rédactrice en Chef • Journal P360°</p>
+            </div>
+          </article>
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant flex items-center gap-gutter-md p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAv5y0-iHbdWkqhx_jnyI0YitOo9X0j8SHpO1V-VBb6GguU0Gm7EQjmk3xgvFLh3JgRql1dxavfdspqYB7t-2iQkoYA9QYxKCcVjTZOfsvYyimLH031u2BpvfFa2dzFjQZXUy_ujyqtzBhx9j5bMiVOwGltDBuq7ke5JFcqD5pyYaPOLzbCxDwINm0LGkX59wiJQpKJl8TKKA_S6WkFxb00Dw4kmov3kVhl1Cm1PFRLwPOXRw" alt="David" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="00b158d4ac2b4a99===../../images/team_david.jpg">
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">David</h3>
+              <p class="font-label text-label-sm text-dark-primary">Partenaires et Contrat</p>
+            </div>
+          </article>
+          <article class="bg-dark-surface-container rounded-lg overflow-hidden border border-dark-outline-variant flex items-center gap-gutter-md p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASHqG7qffdTxUSyz-NE-MWOPBqz2uxE1KjSTP2dlKn_1pORQK6RyKJHO0yLh0nMfZp4ShljDVs3MsMLg254sijgU_aeS7Qp6I5eR1zFD68MPkUmPPt_YdffE4qfnDKT7Qmapi1DquhyvUOQG7CPXcyAw9ifsrq7D4sNe6KegrBXb5E0hRtLh1K_ft2TFr2TtP5ZGvzjk46t7PEN9mWtf0CXLda-cRQafI-3SfJFkR_djLAcdJRvudfLj8" alt="Merveille MAFUELA" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="5b194e9a9a4f4b42===../../uploads/whatsapp-image-2026-12-04-at-10-19-3-971e1d.jpg">
+            <div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Merveille MAFUELA</h3>
+              <p class="font-label text-label-sm text-dark-primary">Service de recouvrement</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Barre de navigation PWA Mobile -->
+    <nav aria-label="Navigation PWA" class="bg-dark-surface-container-low border-t border-dark-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-2 text-center">
+      <a href="#packages-mobile" class="flex flex-col items-center gap-1 text-dark-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">confirmation_number</span>
+        <span class="font-label text-label-sm">Packages</span>
+      </a>
+      <a href="#catalogue-mobile" class="flex flex-col items-center gap-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_library</span>
+        <span class="font-label text-label-sm">Catalogue</span>
+      </a>
+      <a href="#souscription-mobile" class="flex flex-col items-center gap-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit_document</span>
+        <span class="font-label text-label-sm">Souscrire</span>
+      </a>
+      <a href="#equipe-mobile" class="flex flex-col items-center gap-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm">Équipe</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    function choosePkg(pkg) {
+      const sel = document.getElementById('m-pkg');
+      if (sel) sel.value = pkg;
+      const target = document.getElementById('souscription-mobile');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    async function handleMobSub(e) {
+      e.preventDefault();
+      const entity = document.getElementById('m-entity').value;
+      const pkg = document.getElementById('m-pkg').value;
+      const budget = document.getElementById('m-budget').value;
+      const manager = document.getElementById('m-manager').value;
+      if (window.jspdf && window.jspdf.jsPDF) {
+        const doc = new window.jspdf.jsPDF();
+        doc.setFillColor(225, 6, 0);
+        doc.rect(0, 0, 210, 28, 'F');
+        doc.setTextColor(255, 255, 255);
+        doc.setFontSize(18);
+        doc.text("P360° - Souscription Professionnelle", 14, 18);
+        doc.setTextColor(20, 20, 20);
+        doc.setFontSize(12);
+        doc.text("Entité : " + entity, 14, 44);
+        doc.text("Responsable : " + manager, 14, 54);
+        doc.text("Package : " + pkg, 14, 64);
+        doc.text("Budget : " + budget, 14, 74);
+        doc.save("Souscription_P360_" + entity.replace(/\s+/g, '_') + ".pdf");
+      }
+      const waText = encodeURIComponent(`Bonjour P360°, souscription : ${entity} (${pkg}) - Responsable: ${manager} - Budget: ${budget}`);
+      document.getElementById('mob-wa-link').href = `https://wa.me/243835109601?text=${waText}`;
+      document.getElementById('mob-sub-form').classList.add('hidden');
+      document.getElementById('mob-sub-confirm').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>
